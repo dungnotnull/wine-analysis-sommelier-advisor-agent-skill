@@ -1,0 +1,248 @@
+{
+  "skillMeta": {
+    "name": "wine-sommelier-analysis-advisor",
+    "version": "1.0.0",
+    "description": "Production-grade wine analysis and sommelier advisory skill grounded in oenology and Court of Master Sommeliers methodology",
+    "author": "Production Build",
+    "lastUpdated": "2025-01-11"
+  },
+  "framework": {
+    "primaryMethodology": "WSET/Court of Master Sommeliers Deductive Tasting",
+    "supportedFrameworks": [
+      "WSET Systematic Approach to Tasting",
+      "Court of Master Sommeliers Deductive Method",
+      "Terroir Theory (Gladstones, Van Leeuwen)",
+      "Winemaking Chemistry (Ribéreau-Gayon, Jackson)",
+      "Food-and-Wine Pairing Theory (King, Harrington)",
+      "Wine Fault Diagnostics (IMW, CMS)"
+    ]
+  },
+  "tastingAnalysis": {
+    "structure": {
+      "phases": ["appearance", "nose", "palate", "conclusions"],
+      "eachPhaseRequired": true,
+      "sequentialFlow": true
+    },
+    "assessmentScales": {
+      "clarity": ["Clear", "Hazy", "Cloudy"],
+      "intensity": ["Pale", "Medium", "Deep", "Dark"],
+      "sweetness": ["Dry", "Off-dry", "Medium-dry", "Medium", "Sweet", "Luscious"],
+      "acidity": ["Low", "Medium-", "Medium", "Medium+", "High"],
+      "tannin": ["Low", "Medium-", "Medium", "Medium+", "High", "High+"],
+      "alcohol": ["Low", "Medium-", "Medium", "Medium+", "High", "High+"],
+      "body": ["Light", "Medium-", "Medium", "Medium+", "Full"],
+      "finish": ["Short", "Medium", "Long"]
+    },
+    "qualityLevels": ["Poor", "Acceptable", "Good", "Very Good", "Outstanding"],
+    "readiness": ["Drink now", "Hold", "Needs time"]
+  },
+  "faultDetection": {
+    "supportedFaults": [
+      "cork_taint_TCA",
+      "oxidation",
+      "volatile_acidity",
+      "brettanomyces",
+      "reduced_sulfur",
+      "light_struck",
+      "excess_sulfur"
+    ],
+    "severityLevels": {
+      "subtle": "May be acceptable in context",
+      "noticeable": "Context-dependent acceptability",
+      "severe": "Faulty, return or discard"
+    },
+    "detectionProtocol": {
+      "step1": "Assess condition on nose first",
+      "step2": "Cross-check on palate",
+      "step3": "Assess severity level",
+      "step4": "Make context-dependent decision"
+    }
+  },
+  "pairingRules": {
+    "interactionTypes": {
+      "complementary": "Shared similar characteristics",
+      "contrasting": "Opposing characteristics create balance",
+      "molecular": {
+        "acid_fat": "Acid cuts fat, stimulates saliva",
+        "tannin_protein": "Tannins bind proteins, soften perception",
+        "sweetness_spice": "Sugar moderates heat perception",
+        "alcohol_fat": "Alcohol provides heat balancing richness"
+      }
+    },
+    "weightMatching": {
+      "light_wines": ["Light foods", "Salads", "Delicate seafood"],
+      "medium_wines": ["Chicken", "Pork", "Pasta", "Moderate seafood"],
+      "full_wines": ["Steak", "Lamb", "Game", "Rich sauces"]
+    },
+    "prohibitedPairs": [
+      {
+        "description": "High tannin + most seafood",
+        "reason": "Metallic taste, bitter clash",
+        "exceptions": ["Rich oily fish (tuna, salmon) + light red (Pinot Noir)"]
+      },
+      {
+        "description": "High alcohol + very spicy food",
+        "reason": "Amplifies heat perception",
+        "exceptions": []
+      },
+      {
+        "description": "Heavy oak + delicate food",
+        "reason": "Oak overpowers subtle flavors",
+        "exceptions": []
+      }
+    ]
+  },
+  "storageGuidelines": {
+    "idealConditions": {
+      "temperature": {
+        "min": 10,
+        "max": 15,
+        "unit": "celsius",
+        "critical": "Stable, avoid fluctuations"
+      },
+      "humidity": {
+        "min": 60,
+        "max": 70,
+        "unit": "percent"
+      },
+      "light": "Dark preferred, no direct sunlight",
+      "vibration": "Minimal, stationary preferred",
+      "position": "Horizontal for cork-sealed wines"
+    },
+    "servingTemperatures": {
+      "sparkling_light": {"min": 6, "max": 8, "unit": "celsius"},
+      "sparkling_premium": {"min": 8, "max": 10, "unit": "celsius"},
+      "white_light": {"min": 8, "max": 10, "unit": "celsius"},
+      "white_medium": {"min": 10, "max": 12, "unit": "celsius"},
+      "white_full": {"min": 10, "max": 12, "unit": "celsius"},
+      "red_light": {"min": 14, "max": 16, "unit": "celsius"},
+      "red_medium": {"min": 16, "max": 18, "unit": "celsius"},
+      "red_full": {"min": 16, "max": 18, "unit": "celsius"}
+    },
+    "openedWineTimeline": {
+      "white_light": {"min": 1, "max": 3, "unit": "days"},
+      "white_full": {"min": 2, "max": 4, "unit": "days"},
+      "red_light": {"min": 2, "max": 4, "unit": "days"},
+      "red_full": {"min": 3, "max": 5, "unit": "days"},
+      "sparkling": {"min": 1, "max": 3, "unit": "days"},
+      "fortified": {"min": 14, "max": 28, "unit": "days"}
+    }
+  },
+  "validation": {
+    "requiredPhases": ["appearance", "nose", "palate", "conclusions"],
+    "minCompleteness": 0.9,
+    "structureValidation": true,
+    "terminologyValidation": true,
+    "guardrailValidation": true
+  },
+  "outputFormats": {
+    "tastingAnalysis": {
+      "template": "structured_report",
+      "sections": ["Appearance", "Nose", "Palate", "Conclusions"],
+      "requiredFields": ["clarity", "intensity", "condition", "quality_assessment", "readiness"]
+    },
+    "pairingReport": {
+      "template": "structured_pairing",
+      "sections": ["Wine Profile", "Dish Analysis", "Pairing Strategy", "Recommendation", "Service Notes"],
+      "requiredFields": ["wine_characteristics", "dish_analysis", "pairing_approach", "molecular_rationale"]
+    },
+    "faultDiagnosis": {
+      "template": "structured_fault_report",
+      "sections": ["Fault Identification", "Severity Assessment", "Contextual Decision", "Recommendation"],
+      "requiredFields": ["fault_type", "severity_level", "context", "action"]
+    }
+  },
+  "regionalDefaults": {
+    "coolClimateWhites": {
+      "typicalAcidity": "Medium+ to High",
+      "typicalAlcohol": "Low to Medium",
+      "typicalBody": "Light to Medium",
+      "commonCharacteristics": ["High acidity", "Fresh fruit", "Green/herbaceous notes possible"]
+    },
+    "warmClimateReds": {
+      "typicalAcidity": "Low to Medium",
+      "typicalAlcohol": "Medium-High to High",
+      "typicalBody": "Medium to Full",
+      "commonCharacteristics": ["Lower acidity", "Jammy fruit", "Higher alcohol"]
+    }
+  },
+  "thresholds": {
+    "alcoholLow": 11.5,
+    "alcoholMedium": 12.5,
+    "alcoholMediumPlus": 13.5,
+    "alcoholHigh": 14.0,
+    "residualSugarDry": 4,
+    "residualSugarOffDry": 12,
+    "residualSugarMedium": 18,
+    "phLow": 3.2,
+    "phOptimal": 3.4,
+    "phHigh": 3.6,
+    "titratableAcidLow": 5.0,
+    "titratableAcidOptimal": 6.5,
+    "titratableAcidHigh": 8.0
+  },
+  "references": {
+    "knowledgeBase": "SECOND-BRAIN-KNOWLEDGE-PAPER.md",
+    "methodologies": {
+      "deductiveTasting": "references/deductive-tasting-method.md",
+      "terroirScience": "references/terroir-science.md",
+      "winemakingProcess": "references/winemaking-process.md",
+      "foodWinePairing": "references/food-wine-pairing.md",
+      "wineFaults": "references/wine-faults.md",
+      "wineService": "references/wine-service-storage.md"
+    },
+    "citations": {
+      "always_cite": true,
+      "format": "author_year",
+      "sources": [
+        "WSET (2019) WSET Systematic Approach to Tasting Wine",
+        "Court of Master Sommeliers (2020) Deductive Tasting Method",
+        "Gladstones (2011) Wine, Terroir and Climate Change",
+        "Ribéreau-Gayon et al. (2006) Handbook of Enology",
+        "King & Johnston-Barrett (2003) Food and Wine Pairing",
+        "Institute of Masters of Wine (2019) Wine Faults and Analysis"
+      ]
+    }
+  },
+  "hooks": {
+    "preAnalysis": {
+      "enabled": true,
+      "validation": true,
+      "contextLoad": true
+    },
+    "postAnalysis": {
+      "enabled": true,
+      "qualityCheck": true,
+      "structureValidation": true
+    },
+    "onError": {
+      "enabled": true,
+      "fallback": "conservative_assessment",
+      "escalation": "uncertainty_admission"
+    }
+  },
+  "tools": {
+    "alcoholEstimator": {
+      "enabled": true,
+      "precision": "moderate",
+      "input": "brix",
+      "output": "estimated_abv"
+    },
+    "servingTimeCalculator": {
+      "enabled": true,
+      "input": ["guest_count", "duration_hours"],
+      "output": ["bottles_needed", "glass_size_ml"]
+    },
+    "cellaringTracker": {
+      "enabled": true,
+      "input": ["wine_type", "storage_conditions"],
+      "output": "estimated_drinking_window"
+    }
+  },
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "categories": ["analysis", "validation", "error", "performance"],
+    "structured_output": true
+  }
+}
